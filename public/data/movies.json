@@ -1,0 +1,133 @@
+[
+  {
+    "id": "movie-001",
+    "title": "Dune: Part Two",
+    "releaseYear": 2024,
+    "genre": "Science Fiction",
+    "status": "watched",
+    "rating": 9,
+    "notes": "Striking visuals, focused storytelling and an excellent cinema experience.",
+    "dateAdded": "2026-11-20T09:00:00.000Z",
+    "image": "images/dune-part-two.webp"
+  },
+  {
+    "id": "movie-002",
+    "title": "The Wild Robot",
+    "releaseYear": 2024,
+    "genre": "Animation",
+    "status": "plan-to-watch",
+    "rating": null,
+    "notes": "Recommended for its animation and emotional story.",
+    "dateAdded": "2026-11-18T10:30:00.000Z",
+    "image": "images/the-wild-robot.webp"
+  },
+  {
+    "id": "movie-003",
+    "title": "Parasite",
+    "releaseYear": 2019,
+    "genre": "Thriller",
+    "status": "watched",
+    "rating": 9.5,
+    "notes": "A sharp social thriller with memorable shifts in tone.",
+    "dateAdded": "2026-11-15T12:15:00.000Z",
+    "image": "images/parasite.webp"
+  },
+  {
+    "id": "movie-004",
+    "title": "The Batman",
+    "releaseYear": 2022,
+    "genre": "Crime",
+    "status": "watching",
+    "rating": 8,
+    "notes": "Paused halfway through; continue this weekend.",
+    "dateAdded": "2026-11-13T16:45:00.000Z",
+    "image": "images/the-batman.webp"
+  },
+  {
+    "id": "movie-005",
+    "title": "Everything Everywhere All at Once",
+    "releaseYear": 2022,
+    "genre": "Science Fiction",
+    "status": "watched",
+    "rating": 8.5,
+    "notes": "Inventive, funny and unexpectedly moving.",
+    "dateAdded": "2026-11-10T08:20:00.000Z",
+    "image": "images/everything-everywhere-all-at-once.webp"
+  },
+  {
+    "id": "movie-006",
+    "title": "Spirited Away",
+    "releaseYear": 2001,
+    "genre": "Fantasy",
+    "status": "plan-to-watch",
+    "rating": null,
+    "notes": "A classic that has been on the list for too long.",
+    "dateAdded": "2026-11-08T14:00:00.000Z",
+    "image": "images/spirited-away.webp"
+  },
+  {
+    "id": "movie-007",
+    "title": "Knives Out",
+    "releaseYear": 2019,
+    "genre": "Comedy",
+    "status": "watched",
+    "rating": 8,
+    "notes": "A clever mystery with a strong ensemble cast.",
+    "dateAdded": "2026-11-05T11:40:00.000Z",
+    "image": "images/knives-out.webp"
+  },
+  {
+    "id": "movie-008",
+    "title": "Get Out",
+    "releaseYear": 2017,
+    "genre": "Horror",
+    "status": "plan-to-watch",
+    "rating": null,
+    "notes": "Watch before exploring more Jordan Peele films.",
+    "dateAdded": "2026-11-02T17:25:00.000Z",
+    "image": "images/get-out.webp"
+  },
+  {
+    "id": "movie-009",
+    "title": "Mad Max: Fury Road",
+    "releaseYear": 2015,
+    "genre": "Action",
+    "status": "watched",
+    "rating": 9,
+    "notes": "Brilliant practical action and visual storytelling.",
+    "dateAdded": "2026-10-30T09:10:00.000Z",
+    "image": "images/mad-max-fury-road.webp"
+  },
+  {
+    "id": "movie-010",
+    "title": "Past Lives",
+    "releaseYear": 2023,
+    "genre": "Drama",
+    "status": "watching",
+    "rating": null,
+    "notes": "Quiet and thoughtful so far.",
+    "dateAdded": "2026-10-27T13:35:00.000Z",
+    "image": "images/past-lives.webp"
+  },
+  {
+    "id": "movie-011",
+    "title": "The Grand Budapest Hotel",
+    "releaseYear": 2014,
+    "genre": "Comedy",
+    "status": "plan-to-watch",
+    "rating": null,
+    "notes": "Added for the production design and visual style.",
+    "dateAdded": "2026-10-24T15:05:00.000Z",
+    "image": "images/the-grand-budapest-hotel.webp"
+  },
+  {
+    "id": "movie-012",
+    "title": "Arrival",
+    "releaseYear": 2016,
+    "genre": "Science Fiction",
+    "status": "watched",
+    "rating": 9,
+    "notes": "A thoughtful first-contact story worth revisiting.",
+    "dateAdded": "2026-10-20T18:50:00.000Z"
+  }
+]
